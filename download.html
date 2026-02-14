@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download | SuperWinLiteSV</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.subtitle {
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    width: 300px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.info {
+    font-size: 14px;
+    opacity: 0.8;
+    margin: 5px 0;
+}
+
+.download-btn {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #00c6ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #0072ff;
+}
+
+.coming-soon-btn {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #666;
+    color: white;
+    font-weight: bold;
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
+footer {
+    padding: 40px;
+    opacity: 0.6;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Download SuperWinLiteSV</h1>
+    <p class="subtitle">Choose your optimized Windows edition</p>
+</header>
+
+<section class="container">
+
+    <!-- Windows 11 -->
+    <div class="card">
+        <h2>SuperWinLiteSV 11 TEST</h2>
+        <div class="info">Based on Windows 11 24H2</div>
+        <div class="info">Architecture: x64</div>
+        <div class="info">Size: 2.8GB</div>
+        <button class="download-btn"
+            onclick="downloadFile('https://pixeldrain.com/u/3k3LFCKn')">
+            Download
+        </button>
+    </div>
+
+    <!-- Windows 10 22H2 -->
+    <div class="card">
+        <h2>SuperWinLiteSV 10</h2>
+        <div class="info">Based on Windows 10 22H2</div>
+        <div class="info">Architecture: x64</div>
+        <div class="info">Size: 2.5GB</div>
+        <button class="coming-soon-btn" disabled>
+            Coming Soon
+        </button>
+    </div>
+
+    <!-- Windows 10 LTSC -->
+    <div class="card">
+        <h2>SuperWinLiteSV 10 LTSC</h2>
+        <div class="info">Based on Windows 10 LTSC 2021</div>
+        <div class="info">Architecture: x64</div>
+        <div class="info">Size: 2.3GB</div>
+        <button class="coming-soon-btn" disabled>
+            Coming Soon
+        </button>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 SuperWinLiteSV | Optimized Windows Experience
+</footer>
+
+<script>
+function downloadFile(url) {
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = '';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+}
+</script>
+
+</body>
+</html>
